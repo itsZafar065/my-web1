@@ -11,7 +11,7 @@ export default function Navbar() {
 
   return (
     <nav className="flex justify-between items-center p-4 bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white shadow-2xl sticky top-0 z-50">
-      <div className="logo text-2xl font-extrabold tracking-widest animate-pulse">NextUI</div>
+      <div className="logo text-2xl font-extrabold tracking-widest animate-pulse">Zafar</div>
       <div className="flex space-x-6">
         {["/dashboard", "/about", "/contact"].map((path, idx) => (
           <NavLink
