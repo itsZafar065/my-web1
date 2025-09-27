@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: smooth dark mode transition */
+html {
+  transition: background-color 0.5s;
+}
